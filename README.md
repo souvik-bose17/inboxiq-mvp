@@ -1,17 +1,19 @@
-# InboxIQ
+# InboxIQ MVP
+
+**Version 1.0, December 2026.** This repository holds the minimum viable product: the smallest version that lets someone go from email numbers to a next step. New features belong in the [main InboxIQ repository](https://github.com/souvik-bose17/inboxiq).
 
 **Which email campaign should you fix first?** InboxIQ finds the weak step in each campaign, explains it and helps rewrite the email.
 
-[![Short preview of InboxIQ. Click to watch the full demo video.](docs/demo-preview.gif)](https://souvik-bose17.github.io/inboxiq/demo.mp4)
+[![Short preview of InboxIQ. Click to watch the full demo video.](docs/demo-preview.gif)](https://souvik-bose17.github.io/inboxiq-mvp/demo.mp4)
 
-**[Open the live site](https://souvik-bose17.github.io/inboxiq/)** | **[Watch the demo video](https://souvik-bose17.github.io/inboxiq/demo.mp4)** (1 min 11 s, captions, no sound) | [Product documents](docs/README.md)
+**[Open the live site](https://souvik-bose17.github.io/inboxiq-mvp/)** | **[Watch the demo video](https://souvik-bose17.github.io/inboxiq-mvp/demo.mp4)** (1 min 11 s, captions, no sound) | [Product documents](docs/README.md)
 
 ## Start here
 
 | If you have | Open |
 |---|---|
-| 1 minute | [The demo video](https://souvik-bose17.github.io/inboxiq/demo.mp4) |
-| 2 minutes | [The live site](https://souvik-bose17.github.io/inboxiq/). Choose "Start the 1-minute tour" |
+| 1 minute | [The demo video](https://souvik-bose17.github.io/inboxiq-mvp/demo.mp4) |
+| 2 minutes | [The live site](https://souvik-bose17.github.io/inboxiq-mvp/). Choose "Start the 1-minute tour" |
 | 5 minutes | [Product brief](docs/01-product-brief.md) and [competitor scan](docs/03-competitor-scan.md) |
 | 10 minutes | [PRD](docs/05-prd.md) and [case study](docs/10-case-study-and-retrospective.md) |
 
@@ -23,6 +25,10 @@
 4. **Reads your own CSV report** in your browser, without uploading it.
 5. **Checks a domain's** SPF, DKIM, DMARC and MX records.
 6. **Shows its own real usage**, even when it's small.
+
+## What makes this the MVP
+
+It answers one question, "Which email should I fix first?", from start to finish. Anything that didn't help answer it was left out. See [MVP scope](docs/00-mvp-scope.md).
 
 ## What is real and what isn't
 
@@ -55,8 +61,8 @@ Written rules find the problem, so the same numbers always give the same answer.
 You need Node.js 22 or later.
 
 ```
-git clone https://github.com/souvik-bose17/inboxiq
-cd inboxiq
+git clone https://github.com/souvik-bose17/inboxiq-mvp
+cd inboxiq-mvp
 npm install
 npm test
 npm start
@@ -73,6 +79,8 @@ Then open http://localhost:8080. The public helper only answers the live site, s
 | `docs/` | Product documents |
 | `worker/` | The Cloudflare helper |
 | `test/` | Automatic tests |
+
+The MVP and the main site share one Cloudflare helper, so their usage counts are combined.
 
 ## Next
 

@@ -1,5 +1,6 @@
 {
-  "name": "inboxiq",
+  "name": "inboxiq-mvp",
+  "version": "1.0.0",
   "private": true,
   "license": "MIT",
   "scripts": { "start": "npx http-server -p 8080 -c-1 .", "test": "node --test" },
