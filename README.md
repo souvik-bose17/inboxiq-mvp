@@ -1,4 +1,4 @@
-# InboxIQ MVP
+# <img src="icon.svg" width="38" height="38" alt="" align="top"> InboxIQ MVP
 
 **Version 1.0, December 2026.** This repository holds the minimum viable product: the smallest version that lets someone go from email numbers to a next step. New features belong in the [main InboxIQ repository](https://github.com/souvik-bose17/inboxiq).
 
