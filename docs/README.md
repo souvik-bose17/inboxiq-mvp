@@ -1,7 +1,8 @@
-# InboxIQ: product documents
+# InboxIQ MVP: product documents
 
 | Document | What it answers |
 |---|---|
+| [0. MVP scope](00-mvp-scope.md) | What is in the MVP, what isn't, and what would show it works? |
 | [1. Product brief](01-product-brief.md) | What is it, who is it for and what is in the first version? |
 | [2. Assumptions and risks](02-assumptions-and-risks.md) | What might be wrong? |
 | [3. Competitor scan](03-competitor-scan.md) | What exists already, and what is left? |
